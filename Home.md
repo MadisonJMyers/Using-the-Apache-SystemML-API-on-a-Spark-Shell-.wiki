@@ -30,30 +30,28 @@ N/A
 
 ## Overview
 
-Apache SystemML and Apache Spark are invaluable big data tools, but are sometimes confusing to use and take a long time to get used to, especially when there are few beginner tutorials out there. In this journey I will demonstrate how to set up your environment for Apache SystemML API and use it on a Spark Cluster on your computer. This flow is ideal for data exploration and testing in your data science project. After getting the API and cluster set up, I will then quickly show you how to do some basic scala steps to help you get up and running on your project!
+Apache SystemML and Apache Spark are invaluable big data tools, but are sometimes confusing to use and take a long time to get used to, especially when there are few beginner tutorials out there. In this journey I will demonstrate how to set up an IAE Spark cluster and how to use the Apache SystemML API on top of it. This flow is ideal for data exploration and testing in your data science project. After getting the API and cluster set up, I will then quickly show you how to do some basic scala steps to help you get up and running on your project!
 
 When you have completed this journey, you will understand how to:
 
-    Set up your environment for SystemML and its API.
     Spin up a Spark cluster using the IBM Analytics Engine.
     SSH into the Spark Cluster.
+    Set up and start the SystemML API.
     Download data into the Spark Shell.
     Parallelize the information, read in two matrices as RDDs and get the output.
     Execute your script.
 
 ## Flow
 
-    The user sets up their environment following the highlighted steps.
     The user starts a new Spark cluster with the IBM Analytics Engine. 
     The user SSHs into the Spark Cluster and starts the SystemML API using Spark Shell.
     The user downloads a data and loads it into a data frame.
-    The user starts a SystemML context.
-    The user defines a kernel for poisson nonnegative matrix factorization (PNMF) in DML.
+    The user runs through some commands using scala.
 
 
 ## Included Components
 
-    Get familiar with Apache SystemML and its API while also using Apache Spark Shell.
+    Get familiar with Apache SystemML and its API while also using Apache Spark Shell with the IBM Analytics Engine.
 
 ## Featured Technologies
 
